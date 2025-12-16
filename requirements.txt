@@ -6,7 +6,7 @@ charset-normalizer==3.4.2
 click==8.2.1
 colorama==0.4.6
 fastapi==0.115.13
-filelock==3.18.0
+filelock==3.20.1
 fsspec==2025.5.1
 h11==0.16.0
 huggingface-hub==0.33.0
